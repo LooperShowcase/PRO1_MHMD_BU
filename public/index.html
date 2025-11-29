@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>Document</title>
+  </head>
+  <body>
+    <h1>First user Data:</h1>
+    <p id="user"></p>
+
+    <script>
+      fetch('/api/user')
+        .then((response) => response.json())
+        .then((user) => {
+          document.getElementById("user").innerHTML = `
+            Name: ${user.name}<br>
+            Email: ${user.email}<br>
+            Age: ${user.age}<br>
+            City: ${user.city}
+          `;
+        })
+        .catch((error) => {
+          document.getElementById("user").innerHTML = "Error loading user data";
+          console.error("Error:", error);
+        });
+    </script>
+  </body>
+</html>

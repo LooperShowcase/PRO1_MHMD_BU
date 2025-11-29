@@ -1,0 +1,53 @@
+{
+  "users": [
+    {
+      "id": 1,
+      "name": "John Doe",
+      "email": "johndoe@example.com",
+      "age": 30,
+      "city": "New York"
+    },
+    {
+      "id": 2,
+      "name": "Jane Smith",
+      "email": "janesmith@example.com",
+      "age": 25,
+      "city": "Los Angeles"
+    },
+    {
+      "id": 3,
+      "name": "Alice Johnson",
+      "email": "alicej@example.com",
+      "age": 28,
+      "city": "Chicago"
+    },
+    {
+      "id": 4,
+      "name": "Bob Brown",
+      "email": "bobbrown@example.com",
+      "age": 35,
+      "city": "Houston"
+    },
+    {
+      "id": 5,
+      "name": "Charlie Davis",
+      "email": "charlied@example.com",
+      "age": 22,
+      "city": "Phoenix"
+    },
+    {
+      "id": 6,
+      "name": "Eva White",
+      "email": "evaw@example.com",
+      "age": 29,
+      "city": "Philadelphia"
+    },
+    {
+      "id": 7,
+      "name": "George Green",
+      "email": "georgeg@example.com",
+      "age": 32,
+      "city": "San Antonio"
+    }
+  ]
+}
